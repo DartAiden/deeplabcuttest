@@ -1,0 +1,11 @@
+import pandas as pd
+df = pd.read_csv(r"C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\SFi\L14_252606_HEADFIXLICKDLC_resnet50_MouseLickProjectNov26shuffle1_10000_filtered.csv")
+print(df.iloc[0]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.6'])
+print(df.iloc[0]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.7'])
+print(df.iloc[0]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.8'])
+print(df.iloc[1]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.6'])
+print(df.iloc[1]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.7'])
+print(df.iloc[1]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.8'])
+print(df.iloc[2]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.6'])
+print(df.iloc[2]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.7'])
+print(df.iloc[2]['DLC_resnet50_MouseLickProjectNov26shuffle1_10000.8'])

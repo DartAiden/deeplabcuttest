@@ -1,0 +1,3 @@
+model_checkpoint_path: "/common/home/atd92/mouse_licking/dlc-models/iteration-0/MouseLickProjectNov26-trainset90shuffle1/train/snapshot-10000"
+all_model_checkpoint_paths: "/common/home/atd92/mouse_licking/dlc-models/iteration-0/MouseLickProjectNov26-trainset90shuffle1/train/snapshot-5000"
+all_model_checkpoint_paths: "/common/home/atd92/mouse_licking/dlc-models/iteration-0/MouseLickProjectNov26-trainset90shuffle1/train/snapshot-10000"

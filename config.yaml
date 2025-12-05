@@ -1,0 +1,95 @@
+    # Project definitions (do not edit)
+Task: MouseLickProject
+scorer: adart
+date: Nov26
+multianimalproject: false
+identity:
+
+    # Project path (change when moving around)
+project_path: 
+  C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26
+
+    # Annotation data set configuration (and individual video cropping parameters)
+video_sets:
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L13_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L14_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L15_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L16_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L18_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L19_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L20_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L21_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L22_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L23_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L24_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L25_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L26_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\L27_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\T73_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+  ? C:\Users\adart\OneDrive\Documentos\GitHub\deeplabcuttest\MouseLickProject-adart-2025-11-26\videos\T74_252606_HEADFIXLICK.mp4
+  : crop: 0, 1920, 0, 1080
+bodyparts:
+- snout
+- lower_jaw
+- tongue_tip
+- lick_port
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+start: 0
+stop: 1
+numframes2pick: 400
+
+    # Plotting configuration
+skeleton: []
+skeleton_color: black
+pcutoff: 0.6
+dotsize: 12
+alphavalue: 0.7
+colormap: rainbow
+
+    # Training,Evaluation and Analysis configuration
+TrainingFraction:
+- 0.9
+iteration: 0
+default_net_type: resnet_50
+default_augmenter: default
+snapshotindex: -1
+batch_size: 8
+
+    # Cropping Parameters (for analysis and outlier frame detection)
+cropping: false
+    #if cropping is true for analysis, then set the values here:
+x1: 0
+x2: 1920
+y1: 0
+y2: 1080
+
+    # Refinement configuration (parameters from annotation dataset configuration also relevant in this stage)
+corner2move2:
+- 50
+- 50
+move2corner: true
+fps: 60.98
